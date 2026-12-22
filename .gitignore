@@ -1,0 +1,17 @@
+# Ignora tutto, poi ammette solo i file scelti
+*
+!.gitignore
+!README.md
+!LICENSE
+!*.py
+!*.sh
+!suoli/
+!suoli/leggi_legenda.py
+!suoli/uc_suolo.csv
+!scheda_prova_montalcino_centro.txt
+!scheda_prova_montepulciano.txt
+__pycache__/
+
+# Dati LUCAS e file derivati: non si pubblicano (licenza ESDAC)
+lucas*
+!lucas_punti.py
